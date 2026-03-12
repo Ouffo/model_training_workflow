@@ -1,0 +1,22 @@
+# Python 
+.venv/
+.python-version
+.ipynb_checkpoints/
+__pycache__/
+
+# Data
+data/
+!data/*.gitkeep
+
+# Models
+models/
+!models/.gitkeep
+
+# Env
+.env
+.envrc
+
+# MLflow
+mlartifacts/
+mlruns/
+mlflow.db
