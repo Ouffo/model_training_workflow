@@ -5,9 +5,9 @@ import loguru
 import pandas as pd
 import seaborn as sns
 
-from diamonds.model import create_preproc
-from diamonds.params import DATA_PATH
-from diamonds.registry import load_model, save_model
+from .model import create_preproc
+from .params import DATA_PATH
+from .registry import load_model, save_model
 
 logger = loguru.logger
 
